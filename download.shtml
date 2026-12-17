@@ -1,0 +1,132 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=ProgId content=Word.Document>
+<meta name=Generator content="Microsoft Word 9">
+<meta name=Originator content="Microsoft Word 9">
+<link rel=File-List href="./4freaks-Dateien/filelist.xml">
+<link rel=Edit-Time-Data href="./4freaks-Dateien/editdata.mso">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<title>Team</title>
+<!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>Schindler</o:Author>
+  <o:LastAuthor>Schindler</o:LastAuthor>
+  <o:Revision>11</o:Revision>
+  <o:Created>2004-10-07T10:08:00Z</o:Created>
+  <o:LastSaved>2004-10-07T13:43:00Z</o:LastSaved>
+  <o:Pages>3</o:Pages>
+  <o:Words>380</o:Words>
+  <o:Characters>2166</o:Characters>
+  <o:Company>AG</o:Company>
+  <o:Lines>18</o:Lines>
+  <o:Paragraphs>4</o:Paragraphs>
+  <o:CharactersWithSpaces>2660</o:CharactersWithSpaces>
+  <o:Version>9.6926</o:Version>
+ </o:DocumentProperties>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:HyphenationZone>21</w:HyphenationZone>
+ </w:WordDocument>
+</xml><![endif]-->
+<style>
+<!--
+A:hover {color: #00FF00; font-style: italic; font-weight: bold}
+ /* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-parent:"";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+a:link, span.MsoHyperlink
+	{color:lime;
+	text-decoration:underline;
+	text-underline:single;}
+a:visited, span.MsoHyperlinkFollowed
+	{color:lime;
+	text-decoration:underline;
+	text-underline:single;}
+p
+	{margin-right:0cm;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+@page Section1
+	{size:595.3pt 841.9pt;
+	margin:70.85pt 70.85pt 2.0cm 70.85pt;
+	mso-header-margin:35.4pt;
+	mso-footer-margin:35.4pt;
+	mso-paper-source:0;}
+div.Section1
+	{page:Section1;}
+-->
+</style>
+<!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext="edit" spidmax="1027"/>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="1"/>
+ </o:shapelayout></xml><![endif]-->
+<meta http-equiv=Content-Language content=de>
+</head>
+
+<body bgcolor=white background=neszihg1.jpg lang=DE-AT link=lime vlink=lime
+style='tab-interval:35.4pt' alink="#00FF00">
+
+<p align=center style='text-align:center'><font color="#00FF00"><b><span style='font-size:24.0pt;
+mso-bidi-font-size:13.5pt;color:lime'>TEARDROPS OF THE ORIENT </span></b></font></p>
+<p align=center style='text-align:center'><font color="#00FF00"><b><span style='font-size:24.0pt;
+mso-bidi-font-size:13.5pt;color:lime'>DIE GESPALTENE
+    WELT - DOWNLOAD</span><span
+style='font-size:24.0pt;mso-bidi-font-size:12.0pt'><o:p></o:p></span></b></font><font color="#00FF00"><b><span
+style='font-size:24.0pt;mso-bidi-font-size:12.0pt'><o:p></o:p></span></b></font></p>
+<p align=center style='text-align:center'><font color="#00FF00"><span style='font-size:14.0pt;
+mso-bidi-font-size:13.5pt;color:lime'>Gemeinschaftsprojekt österreichischer Künstler
+    &quot;Wolfman Gang and Friends&quot;<span
+style="mso-spacerun: yes">    </span><o:p></o:p></span></font></p>
+
+<p align=center style='text-align:center'><font color="#00FF00"><span style='font-size:20.0pt; mso-bidi-font-size:13.5pt;color:lime'>Ich habe für die Flutkatastrohpe in Südostasien gespendet und bin daher zum Download des Songs "Teardrops of the Orient" berechtigt:</span></font></p>
+<center><form action="http://wolfman.ednet.at/cgi/download" method="get">
+<font color=#ff0000><b><!--#echo var="QUERY_STRING" --></b></font>
+<input type="hidden" name="errorPage" value="http://wolfman.ednet.at/download.shtml">
+<table border=0 cellspacing=4 cellpadding=0>
+ <tr><td><font color="#00FF00">Vorname</font></td><td><input name="vorname" type="text" size="30" maxlength="30"></td></tr>
+ <tr><td><font color="#00FF00">Nachname</font></td><td><input name="nachname" type="text" size="30" maxlength="30"></td></tr>
+ <tr><td><font color="#00FF00">Erlagschein Empf&auml;nger</font></td><td><input name="erlagschein" type="text" size="30" maxlength="30"></td></tr>
+ <tr><td><font color="#00FF00">gespendete Summe</font></td><td><input type="text" name="summe"> <font color="#00FF00">(bitte nur Ziffern eingeben)</font></td></tr>
+ <tr><td colspan=2>&nbsp;</td></tr>
+ <tr><td colspan=2 align=center><input type="submit" value="Cover anzeigen..." name="download"><input type="submit" value="Cover downloaden..." name="download"></td></tr>
+ <tr><td colspan=2 align=center><input type="submit" value="Song (low quality) abspielen..." name="download"><input type="submit" value="Song (low quality) downloaden..." name="download">
+ <tr><td colspan=2 align=center><input type="submit" value="Song (high quality) abspielen..." name="download"><input type="submit" value="Song (high quality) downloaden..." name="download">
+</table>
+</form></center>
+
+<center><h2><font color=#00ff00>Aktueller Status: <!--#include virtual="/cgi/downloadStatus" --></font></h2></center>
+
+<p align=center style='text-align:center'><font color="#00FF00"><span style='font-size:20.0pt; mso-bidi-font-size:13.5pt;color:lime'>Die eingegebenen Daten werden selbstverständlich vertraulich behandelt</span></font></p>
+
+<p align=center style='text-align:center'><font color="#00FF00"><span style='font-size:20.0pt; mso-bidi-font-size:13.5pt;color:lime'>Falls es Probleme mit dem Download gibt, bitten den jeweils anderen Button probieren.<br><br>Viel Spass mit dem Song !<br><br></span></font></p>
+
+<p align=center style='text-align:center'><font color="#00FF00"><span style='font-size:20.0pt; mso-bidi-font-size:13.5pt;color:lime'><a href="http://wolfman.ednet.at">zur&uuml;ck zur Homepage</a></span></font></p>
+
+</body>
+
+</html>
